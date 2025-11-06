@@ -1,0 +1,1863 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<config>
+  <settings>
+    <preloader image="images/Aerea360000009.jpg?t=1762435810" />
+    <userInterface showProgressPulse="false" showZoomButtons="true" showToolTips="true" showHotspotsButton="true" showFullScreenButton="true" showTogglePlayButton="true" showArrows="true" toolbarAlign="center" toolbarBackColor="transparent" toolbarHoverColor="#808285" toolbarForeColor="#A7A9AE" toolbarBackAlpha="0" toolbarAlpha="1" showProgressNumbers="true" showFullScreenToolbar="false" fullScreenBackColor="transparent" toolbarPosition="0" customCursorClass="default_cursor" viewerHint="" toolbarAutohide="false" showToolbarOnLoadStart="false" showProgressBar="true" skin="basic" />
+    <control dragSpeed="0.21" doubleClickZooms="true" disableMouseControl="false" showHighresOnFullScreen="true" mouseHoverDrag="false" hideHotspotsOnLoad="false" hideHotspotsOnZoom="false" rowSensitivity="15" dragSensitivity="10" inBrowserFullScreen="false" doubleClickFullscreen="false" zoomSteps="1" zoomSpeed="300" singleClickZooms="false" pauseOnPreload="false" resumePreloadOnHover="false" mouseWheelDrag="false" mouseWheelDragZoomOnly="false" allowRotateInputInZoom="false" allowPanX="true" allowPanY="true" dragAcceleration="1" centerZoom="false" maxZoom="100" />
+    <rotation firstImage="9" rotate="false" rotatePeriod="7" bounce="false" rotateDirection="-1" forceDirection="false" inertiaRelToDragSpeed="true" inertiaTimeToStop="700" inertiaMaxInterval="120" useInertia="true" flipHorizontalInput="false" flipVerticalInput="false" bounceRows="true" rowsOnSingleIndex="false" flipAxis="false" spinOnPageScroll="false" pageScrollFollow="false" pageScrollDelay="300" pageScrollPeriod="3" autoPlayOnDragRelease="false" />
+  </settings>
+  <hotspots>
+    <hotspot id="ACESSO SHOPPING" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Acesso Shopping-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="TERMINAL DE ÔNIBUS" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Terminal ônibus-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="DIFERENCIAIS DO BAIRRO" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Diferenciais do Bairro-4k-high fidelity v2-3840w.png?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="MASTERPLAN C. FIGUEIRA" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Masterplan Casa Figueira-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="PASSEIO" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Passeio-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="PARQUE" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Parque-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="VIAS" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Vias-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="FACHADA 1" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Fachada 1-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="FACHADA 2" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Fachada 2-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="FACHADA 3" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Fachada 3-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="IMPLANTAÇÃO 1" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/implantação 1-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="IMPLANTAÇÃO 2" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Implantação 2-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="BRISES" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Brises-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="PAISAGISMO" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Paisagismo-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="PISCINA" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Piscina-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="CASA DE FESTAS" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Casa de festas-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="PARQUINHO NATURALIZADO" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Parquinho naturalizado-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="ESTARES" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Estares-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="PRAÇA MOLHADA" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Praça molhada-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="ACADEMIA EXTERNA" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Academia externa-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="PET PLACE" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Espaço Pet-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="ARENA DE AREIA" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Arena de areia-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="FLORESTA DE BOLSO" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Floresta de bolso-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="PRAÇA GRAMADA" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Praça gramada-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="INTERNAS 1" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Internas 1-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="INTERNAS 2" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Internas 2-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+    <hotspot id="INTERNAS 3" renderMode="1" indicatorImage="circ-cross-thin-blue.svg" activateOnClick="true" deactivateOnClick="true" effects="pulseSimple,2000" margin="0,0,0,0" align="center,center">
+      <spotinfo src="images/spots/Internas 3-4k-high fidelity v2-3840w.jpg?t=1762435810" imgWidth="3840" imgWidthMin="1920" />
+    </hotspot>
+  </hotspots>
+  <images rows="1">
+    <image src="images/Aerea360000000.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000001.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000002.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000003.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000004.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000005.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000006.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000007.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000008.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000009.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000010.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000011.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000012.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000013.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000014.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000015.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000016.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000017.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000018.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000019.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000020.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000021.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000022.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000023.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000024.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000025.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000026.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000027.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000028.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000029.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000030.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000031.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000032.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000033.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000034.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000035.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000036.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000037.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000038.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000039.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000040.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000041.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000042.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000043.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000044.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000045.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000046.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000047.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000048.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000049.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000050.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000051.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000052.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000053.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000054.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000055.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000056.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000057.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000058.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000059.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+    <image src="images/Aerea360000060.jpg?t=1762435810">
+      <hotspot source="ACESSO SHOPPING" offsetX="194" offsetY="422" />
+      <hotspot source="TERMINAL DE ÔNIBUS" offsetX="194" offsetY="714" />
+      <hotspot source="DIFERENCIAIS DO BAIRRO" offsetX="194" offsetY="273" />
+      <hotspot source="MASTERPLAN C. FIGUEIRA" offsetX="194" offsetY="127" />
+      <hotspot source="PASSEIO" offsetX="194" offsetY="568" />
+      <hotspot source="PARQUE" offsetX="194" offsetY="863" />
+      <hotspot source="VIAS" offsetX="194" offsetY="1009" />
+      <hotspot source="FACHADA 1" offsetX="194" offsetY="1155" />
+      <hotspot source="FACHADA 2" offsetX="194" offsetY="1304" />
+      <hotspot source="FACHADA 3" offsetX="194" offsetY="1450" />
+      <hotspot source="IMPLANTAÇÃO 1" offsetX="194" offsetY="1596" />
+      <hotspot source="IMPLANTAÇÃO 2" offsetX="193" offsetY="1743" />
+      <hotspot source="BRISES" offsetX="194" offsetY="1891" />
+      <hotspot source="PAISAGISMO" offsetX="194" offsetY="2036" />
+      <hotspot source="PISCINA" offsetX="3646" offsetY="200" />
+      <hotspot source="CASA DE FESTAS" offsetX="3646" offsetY="347" />
+      <hotspot source="PARQUINHO NATURALIZADO" offsetX="3648" offsetY="494" />
+      <hotspot source="ESTARES" offsetX="3648" offsetY="641" />
+      <hotspot source="PRAÇA MOLHADA" offsetX="3648" offsetY="788" />
+      <hotspot source="ACADEMIA EXTERNA" offsetX="3648" offsetY="934" />
+      <hotspot source="PET PLACE" offsetX="3648" offsetY="1081" />
+      <hotspot source="ARENA DE AREIA" offsetX="3648" offsetY="1228" />
+      <hotspot source="FLORESTA DE BOLSO" offsetX="3648" offsetY="1375" />
+      <hotspot source="PRAÇA GRAMADA" offsetX="3646" offsetY="1524" />
+      <hotspot source="INTERNAS 1" offsetX="3646" offsetY="1667" />
+      <hotspot source="INTERNAS 2" offsetX="3648" offsetY="1816" />
+      <hotspot source="INTERNAS 3" offsetX="3648" offsetY="1963" />
+    </image>
+  </images>
+</config>
